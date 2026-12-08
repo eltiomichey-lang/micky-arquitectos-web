@@ -94,7 +94,22 @@
           <label class="block font-semibold text-brandPrimary mb-1">Nombre Completo *</label>
           <input id="reqName" type="text" required placeholder="Ej: Carlos Mendoza" class="w-full px-3.5 py-2.5 rounded-xl border border-brandBorder bg-white focus:outline-none">
         </div>
-        <div>
+        <div data-campo-completo>
+          <label class="block font-semibold text-brandPrimary mb-1">Servicio solicitado *</label>
+          <select id="reqService" class="w-full px-3.5 py-2.5 rounded-xl border border-brandBorder bg-white focus:outline-none">
+            <option>Modelado en Revit</option>
+            <option>Modelado en AutoCAD</option>
+            <option>Modelado en SketchUp</option>
+            <option>Asesorías personalizadas</option>
+            <option>Clases (Niveles)</option>
+            <option>Tesis</option>
+            <option>Clases en vivo personalizadas</option>
+            <option>Propuesta para obra</option>
+            <option>Ejecución de obra</option>
+            <option>Saneamiento técnico legal</option>
+          </select>
+        </div>
+        <div data-campo-completo>
           <label class="block font-semibold text-brandPrimary mb-1">Universidad</label>
           <input id="reqUni" type="text" list="listaUniversidades" autocomplete="off" placeholder="Ej: PUCP, UPC, UNI y otras" class="w-full px-3.5 py-2.5 rounded-xl border border-brandBorder bg-white focus:outline-none">
           <datalist id="listaUniversidades">
@@ -108,7 +123,7 @@
             <option value="Particular / Empresa"></option>
           </datalist>
         </div>
-        <div>
+        <div data-campo-completo>
           <label class="block font-semibold text-brandPrimary mb-1">Tiempo de entrega deseado *</label>
           <select id="reqTime" class="w-full px-3.5 py-2.5 rounded-xl border border-brandBorder bg-white focus:outline-none">
             <option>Urgente (24 a 48 horas)</option>
@@ -118,7 +133,7 @@
           </select>
         </div>
         <div>
-          <label class="block font-semibold text-brandPrimary mb-1">Detalles de tu proyecto *</label>
+          <label id="reqDescLabel" class="block font-semibold text-brandPrimary mb-1">Detalles de tu proyecto *</label>
           <textarea id="reqDesc" rows="3" required placeholder="Describe brevemente lo que necesitas: escala, número de pisos, entregables..." class="w-full px-3.5 py-2.5 rounded-xl border border-brandBorder bg-white focus:outline-none"></textarea>
         </div>
 

@@ -4,6 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Servicios | Micky Arquitectos</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="imagenes/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="imagenes/favicon-180.png">
   <meta name="description" content="Modelado BIM en Revit, planos en AutoCAD, visualización 3D en SketchUp y asesorías personalizadas." />
 
   <script src="https://cdn.tailwindcss.com"></script>
@@ -114,6 +116,21 @@
           </a>
           <a href="#servicio-clases" class="shrink-0 inline-flex items-center gap-2 rounded-full border border-brandBorder bg-white px-5 py-2.5 text-sm font-semibold shadow-sm text-brandPrimary hover:border-brandAccent hover:text-brandAccent transition-colors">
             <i class="fa-solid fa-chalkboard-teacher text-indigo-600"></i> Clases
+          </a>
+          <a href="#servicio-tesis" class="shrink-0 inline-flex items-center gap-2 rounded-full border border-brandBorder bg-white px-5 py-2.5 text-sm font-semibold shadow-sm text-brandPrimary hover:border-brandAccent hover:text-brandAccent transition-colors">
+            <i class="fa-solid fa-graduation-cap text-violet-600"></i> Tesis
+          </a>
+          <a href="#servicio-clases-vivo" class="shrink-0 inline-flex items-center gap-2 rounded-full border border-brandBorder bg-white px-5 py-2.5 text-sm font-semibold shadow-sm text-brandPrimary hover:border-brandAccent hover:text-brandAccent transition-colors">
+            <i class="fa-solid fa-video text-sky-600"></i> Clases en vivo
+          </a>
+          <a href="#servicio-propuesta-obra" class="shrink-0 inline-flex items-center gap-2 rounded-full border border-brandBorder bg-white px-5 py-2.5 text-sm font-semibold shadow-sm text-brandPrimary hover:border-brandAccent hover:text-brandAccent transition-colors">
+            <i class="fa-solid fa-compass-drafting text-orange-600"></i> Propuesta de obra
+          </a>
+          <a href="#servicio-ejecucion-obra" class="shrink-0 inline-flex items-center gap-2 rounded-full border border-brandBorder bg-white px-5 py-2.5 text-sm font-semibold shadow-sm text-brandPrimary hover:border-brandAccent hover:text-brandAccent transition-colors">
+            <i class="fa-solid fa-hammer text-yellow-600"></i> Ejecución de obra
+          </a>
+          <a href="#servicio-saneamiento" class="shrink-0 inline-flex items-center gap-2 rounded-full border border-brandBorder bg-white px-5 py-2.5 text-sm font-semibold shadow-sm text-brandPrimary hover:border-brandAccent hover:text-brandAccent transition-colors">
+            <i class="fa-solid fa-scale-balanced text-rose-600"></i> Saneamiento legal
           </a>
         </div>
 
@@ -246,6 +263,130 @@
             </div>
           </article>
 
+          <!-- Tesis -->
+          <article id="servicio-tesis" data-reveal class="group bg-white border border-brandBorder rounded-2xl overflow-hidden hover-card shadow-sm hover:shadow-xl transition-shadow flex flex-col">
+            <div class="relative h-52">
+              <img src="imagenes/asesor_tesis.jpg" alt="Tesis" class="w-full h-full object-cover" loading="lazy">
+              <span class="absolute right-4 top-4 text-[10px] font-bold tracking-wider text-white bg-violet-600/90 border border-white/30 px-3 py-1 rounded-full">PRE / POSGRADO</span>
+            </div>
+            <div class="p-8 flex-1 flex flex-col">
+              <h2 class="text-xl font-semibold text-brandPrimary mb-2">Tesis</h2>
+              <p class="text-brandPrimary/80 text-[15px] leading-relaxed mb-6 flex-1">
+                Apoyo en elaboración de tesis para pre grado y posgrado en carreras afines: Ingeniería Civil y Arquitectura. Modelado, planos, renders y documentación técnica.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span class="text-[11px] font-bold tracking-wider text-brandAccent uppercase px-3 py-1.5 rounded-full border border-brandAccent/20 bg-brandAccent/5">PRE GRADO</span>
+                <span class="text-[11px] font-bold tracking-wider text-brandAccent uppercase px-3 py-1.5 rounded-full border border-brandAccent/20 bg-brandAccent/5">POSGRADO</span>
+                <span class="text-[11px] font-bold tracking-wider text-brandAccent uppercase px-3 py-1.5 rounded-full border border-brandAccent/20 bg-brandAccent/5">ING. CIVIL</span>
+              </div>
+              <div class="flex items-center justify-between border-t border-brandBorder pt-6 mb-6 text-[11px] font-bold tracking-wider text-brandPrimary/70 uppercase">
+                <span><i class="fa-regular fa-clock mr-1 text-brandAccent"></i>Plazo a coordinar</span>
+                <span><i class="fa-solid fa-user-check mr-1 text-brandAccent"></i>1 a 1</span>
+              </div>
+              <button onclick="selectServiceModal('Tesis')" class="w-full py-3.5 rounded-xl bg-brandPrimary text-white text-sm font-bold tracking-wide hover:bg-brandAccent transition-colors flex items-center justify-center gap-2">
+                SOLICITAR ESTE SERVICIO <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Clases en vivo personalizadas -->
+          <article id="servicio-clases-vivo" data-reveal class="group bg-white border border-brandBorder rounded-2xl overflow-hidden hover-card shadow-sm hover:shadow-xl transition-shadow flex flex-col">
+            <div class="relative h-52">
+              <img src="imagenes/clases_vivo.jpg" alt="Clases en vivo" class="w-full h-full object-cover" loading="lazy">
+              <span class="absolute right-4 top-4 text-[10px] font-bold tracking-wider text-white bg-sky-600/90 border border-white/30 px-3 py-1 rounded-full">EN VIVO</span>
+            </div>
+            <div class="p-8 flex-1 flex flex-col">
+              <h2 class="text-xl font-semibold text-brandPrimary mb-2">Clases en vivo personalizadas</h2>
+              <p class="text-brandPrimary/80 text-[15px] leading-relaxed mb-6 flex-1">
+                Sesiones en vivo adaptadas a tu ritmo y proyecto real. Aprende Revit, AutoCAD o SketchUp con acompañamiento directo y ejercicios prácticos desde el inicio.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span class="text-[11px] font-bold tracking-wider text-brandAccent uppercase px-3 py-1.5 rounded-full border border-brandAccent/20 bg-brandAccent/5">EN VIVO</span>
+                <span class="text-[11px] font-bold tracking-wider text-brandAccent uppercase px-3 py-1.5 rounded-full border border-brandAccent/20 bg-brandAccent/5">PERSONALIZADO</span>
+              </div>
+              <div class="flex items-center justify-between border-t border-brandBorder pt-6 mb-6 text-[11px] font-bold tracking-wider text-brandPrimary/70 uppercase">
+                <span><i class="fa-regular fa-clock mr-1 text-brandAccent"></i>Horario a coordinar</span>
+                <span><i class="fa-solid fa-user-check mr-1 text-brandAccent"></i>1 a 1</span>
+              </div>
+              <button onclick="selectServiceModal('Clases en vivo personalizadas')" class="w-full py-3.5 rounded-xl bg-brandGreen text-white text-sm font-bold tracking-wide hover:bg-brandAccent transition-colors flex items-center justify-center gap-2">
+                SOLICITAR CLASES <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Propuesta para obra -->
+          <article id="servicio-propuesta-obra" data-reveal class="group bg-white border border-brandBorder rounded-2xl overflow-hidden hover-card shadow-sm hover:shadow-xl transition-shadow flex flex-col">
+            <div class="relative h-52">
+              <img src="imagenes/propuestas_obra.jpg" alt="Propuesta para obra" class="w-full h-full object-cover" loading="lazy">
+            </div>
+            <div class="p-8 flex-1 flex flex-col">
+              <h2 class="text-xl font-semibold text-brandPrimary mb-2">Propuesta para obra</h2>
+              <p class="text-brandPrimary/80 text-[15px] leading-relaxed mb-6 flex-1">
+                Diseños y modelados de proyectos para interiores y exteriores: viviendas, edificaciones y más. Presentaciones visuales listas para sustentar o licitar.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span class="text-[11px] font-bold tracking-wider text-brandAccent uppercase px-3 py-1.5 rounded-full border border-brandAccent/20 bg-brandAccent/5">INTERIORES</span>
+                <span class="text-[11px] font-bold tracking-wider text-brandAccent uppercase px-3 py-1.5 rounded-full border border-brandAccent/20 bg-brandAccent/5">EXTERIORES</span>
+                <span class="text-[11px] font-bold tracking-wider text-brandAccent uppercase px-3 py-1.5 rounded-full border border-brandAccent/20 bg-brandAccent/5">VIVIENDA</span>
+              </div>
+              <div class="flex items-center justify-between border-t border-brandBorder pt-6 mb-6 text-[11px] font-bold tracking-wider text-brandPrimary/70 uppercase">
+                <span><i class="fa-regular fa-clock mr-1 text-brandAccent"></i>Plazo a coordinar</span>
+                <span><i class="fa-solid fa-user-check mr-1 text-brandAccent"></i>1 a 1</span>
+              </div>
+              <button onclick="selectServiceModal('Propuesta para obra')" class="w-full py-3.5 rounded-xl bg-brandPrimary text-white text-sm font-bold tracking-wide hover:bg-brandAccent transition-colors flex items-center justify-center gap-2">
+                SOLICITAR ESTE SERVICIO <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Ejecución de obra -->
+          <article id="servicio-ejecucion-obra" data-reveal class="group bg-white border border-brandBorder rounded-2xl overflow-hidden hover-card shadow-sm hover:shadow-xl transition-shadow flex flex-col">
+            <div class="relative h-52">
+              <img src="imagenes/ejecucion_obra.webp" alt="Ejecución de obra" class="w-full h-full object-cover" loading="lazy">
+            </div>
+            <div class="p-8 flex-1 flex flex-col">
+              <h2 class="text-xl font-semibold text-brandPrimary mb-2">Ejecución de obra</h2>
+              <p class="text-brandPrimary/80 text-[15px] leading-relaxed mb-6 flex-1">
+                Gestión y seguimiento técnico para la ejecución de proyectos de construcción. Coordinación de planos, especificaciones y control de avance en obra.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span class="text-[11px] font-bold tracking-wider text-brandAccent uppercase px-3 py-1.5 rounded-full border border-brandAccent/20 bg-brandAccent/5">CONSTRUCCIÓN</span>
+                <span class="text-[11px] font-bold tracking-wider text-brandAccent uppercase px-3 py-1.5 rounded-full border border-brandAccent/20 bg-brandAccent/5">GESTIÓN</span>
+              </div>
+              <div class="flex items-center justify-between border-t border-brandBorder pt-6 mb-6 text-[11px] font-bold tracking-wider text-brandPrimary/70 uppercase">
+                <span><i class="fa-regular fa-clock mr-1 text-brandAccent"></i>Plazo a coordinar</span>
+                <span><i class="fa-solid fa-user-check mr-1 text-brandAccent"></i>1 a 1</span>
+              </div>
+              <button onclick="selectServiceModal('Ejecución de obra')" class="w-full py-3.5 rounded-xl bg-brandPrimary text-white text-sm font-bold tracking-wide hover:bg-brandAccent transition-colors flex items-center justify-center gap-2">
+                SOLICITAR ESTE SERVICIO <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Saneamiento técnico legal -->
+          <article id="servicio-saneamiento" data-reveal class="group bg-white border border-brandBorder rounded-2xl overflow-hidden hover-card shadow-sm hover:shadow-xl transition-shadow flex flex-col">
+            <div class="relative h-52">
+              <img src="imagenes/saneamiento-fisico-legal.jpg" alt="Saneamiento técnico legal" class="w-full h-full object-cover" loading="lazy">
+            </div>
+            <div class="p-8 flex-1 flex flex-col">
+              <h2 class="text-xl font-semibold text-brandPrimary mb-2">Saneamiento técnico legal</h2>
+              <p class="text-brandPrimary/80 text-[15px] leading-relaxed mb-6 flex-1">
+                Regularización técnica y legal de predios, declaratorias de fábrica, independizaciones y trámites ante municipalidad para poner en regla tu propiedad.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span class="text-[11px] font-bold tracking-wider text-brandAccent uppercase px-3 py-1.5 rounded-full border border-brandAccent/20 bg-brandAccent/5">REGULARIZACIÓN</span>
+                <span class="text-[11px] font-bold tracking-wider text-brandAccent uppercase px-3 py-1.5 rounded-full border border-brandAccent/20 bg-brandAccent/5">TRÁMITES</span>
+              </div>
+              <div class="flex items-center justify-between border-t border-brandBorder pt-6 mb-6 text-[11px] font-bold tracking-wider text-brandPrimary/70 uppercase">
+                <span><i class="fa-regular fa-clock mr-1 text-brandAccent"></i>Plazo a coordinar</span>
+                <span><i class="fa-solid fa-user-check mr-1 text-brandAccent"></i>1 a 1</span>
+              </div>
+              <button onclick="selectServiceModal('Saneamiento técnico legal')" class="w-full py-3.5 rounded-xl bg-brandPrimary text-white text-sm font-bold tracking-wide hover:bg-brandAccent transition-colors flex items-center justify-center gap-2">
+                SOLICITAR ESTE SERVICIO <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </button>
+            </div>
+          </article>
+
         </div>
       </div>
     </section>
@@ -294,8 +435,8 @@
 
   <div id="site-widgets"></div>
 
-  <script src="js/widgets.js?v=3"></script>
-  <script src="js/layout-loader.js?v=3"></script>
-  <script src="js/main.js?v=3"></script>
+  <script src="js/widgets.js?v=5"></script>
+  <script src="js/layout-loader.js?v=5"></script>
+  <script src="js/main.js?v=5"></script>
 </body>
 </html>

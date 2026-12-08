@@ -45,9 +45,32 @@ function quoteFromHero(event) {
 }
 
 /* ---------- Abrir solicitud de servicio ---------- */
+/* Servicios de obra y trámites: solo piden nombre y detalle */
+const SERVICIOS_FORM_SIMPLE = ['Propuesta para obra', 'Ejecución de obra', 'Saneamiento técnico legal'];
+
+function esFormSimple(serviceName) {
+  return SERVICIOS_FORM_SIMPLE.includes(serviceName);
+}
+
 function selectServiceModal(serviceName) {
   currentSelectedService = serviceName;
   document.getElementById('modalServiceName').textContent = serviceName;
+  const serviceSelect = document.getElementById('reqService');
+  if (serviceSelect) serviceSelect.value = serviceName;
+
+  const simple = esFormSimple(serviceName);
+  document.querySelectorAll('#serviceModal [data-campo-completo]').forEach(campo => {
+    campo.classList.toggle('hidden', simple);
+  });
+  const descLabel = document.getElementById('reqDescLabel');
+  if (descLabel) descLabel.textContent = simple ? '¿Qué necesitas? *' : 'Detalles de tu proyecto *';
+  const desc = document.getElementById('reqDesc');
+  if (desc) {
+    desc.placeholder = simple
+      ? 'Cuéntanos qué necesitas: tipo de proyecto, ubicación, metraje...'
+      : 'Describe brevemente lo que necesitas: escala, número de pisos, entregables...';
+  }
+
   openModal('serviceModal');
 }
 
@@ -59,12 +82,18 @@ function sendWhatsAppRequest(event) {
   const uni = document.getElementById('reqUni').value;
   const time = document.getElementById('reqTime').value;
   const desc = document.getElementById('reqDesc').value;
+  const serviceSelect = document.getElementById('reqService');
+  const service = (serviceSelect && serviceSelect.value) || currentSelectedService;
 
-  const message = `Hola Micky Arquitectos, deseo solicitar: ${currentSelectedService}\n` +
-                  `• Nombre: ${name}\n` +
-                  (uni ? `• Universidad/Empresa: ${uni}\n` : '') +
-                  `• Tiempo de entrega: ${time}\n` +
-                  `• Proyecto: ${desc}`;
+  const message = esFormSimple(service)
+    ? `Hola Micky Arquitectos, deseo solicitar: ${service}\n` +
+      `• Nombre: ${name}\n` +
+      `• Lo que necesito: ${desc}`
+    : `Hola Micky Arquitectos, deseo solicitar: ${service}\n` +
+      `• Nombre: ${name}\n` +
+      (uni ? `• Universidad/Empresa: ${uni}\n` : '') +
+      `• Tiempo de entrega: ${time}\n` +
+      `• Proyecto: ${desc}`;
 
   const phone = '51934403147';
   const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
